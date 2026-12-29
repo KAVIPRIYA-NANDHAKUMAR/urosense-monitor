@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Urosense",
+  "short_name": "Urosense",
+  "description": "Live net-water weight and volume monitoring over Bluetooth LE.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08131d",
+  "theme_color": "#08131d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
+
